@@ -1,0 +1,70 @@
+*{
+  margin:0 ;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'poppins' , sans-serif;
+}
+
+body{
+background:linear-gradient(to bottom ,#FFBFA3,#FADCD9);
+height: 300vh;
+padding: 10px 20px;
+}
+
+body h1{
+  color:hwb(349 11% 43%);
+}
+
+.back-btn{
+  background:#fff;
+  color:#111;
+  padding: 2px 12px;
+  margin-top: 12px;
+  text-decoration: none;
+  border: none;
+  border-radius: 2px;
+  margin-left: 10px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.back-btn:hover{
+  background:#665;
+  color:#eee;
+}
+
+img{
+  border:6px solid #433d3d
+}
+
+.box{
+  background:rgba(255, 255, 255, .1);
+  backdrop-filter:blur(1000000000px);
+  border:2px solid rgb(255, 255, 255, .2);
+  padding: 30px;
+  display: grid;
+  grid-template-columns:repeat(2, 1fr) ;
+  gap: 10px;
+  height: 200vh;
+}
+
+.slash{
+  text-decoration: line-through;
+  color: #666;
+}
+
+.box e{
+  font-weight: 1000;
+}
+
+.box g{
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+
+@media (max-width:768px){
+  .hero{flex-direction: column;}
+  .left h1 { font-size: 32px;}
+  nav {display:none;}
+}

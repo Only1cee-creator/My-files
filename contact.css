@@ -1,0 +1,27 @@
+*{
+  margin:0 ;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'poppins' , sans-serif;
+}
+
+body{
+  padding: 10px;
+}
+
+body h1{
+  color: hwb(349 11% 43%)
+}
+
+body p{
+  line-height: 2;
+}
+
+.footer{
+  color:#111;
+  font-weight: 600;
+}
+
+.text{
+  color: hwb(349 11% 43%)
+}
